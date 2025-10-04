@@ -1,0 +1,45 @@
+🎯 CYBER HUNT - HOW TO RUN THE GAME
+=====================================
+
+QUICK START (Windows):
+1. Double-click "start-game.bat"
+2. Wait for the browser to open automatically
+3. If it doesn't open, go to: http://localhost:3000
+
+QUICK START (Mac/Linux):
+1. Open terminal in this folder
+2. Run: npm run dev
+3. Open browser to: http://localhost:3000
+
+MANUAL START:
+1. Open terminal/command prompt in this folder
+2. Run: npm install (first time only)
+3. Run: npm run dev
+4. Open browser to: http://localhost:3000
+
+GAME CONTROLS:
+- Mouse: Move crosshair and click to eliminate targets
+- EMP Pulse: Clears visual effects (15s cooldown)
+- Scanner: Highlights real threat (20s cooldown)
+- Sound Toggle: Enable/disable audio
+
+DIFFICULTY LEVELS:
+- Easy: 15 targets, 6s detection, 5 misses allowed
+- Medium: 25 targets, 4s detection, 4 misses, effects
+- Hard: 35 targets, 3s detection, 3 misses, 60s timer
+
+FEATURES:
+✅ Sound effects with toggle
+✅ Particle system
+✅ Screen shake effects
+✅ High score tracking
+✅ Three difficulty levels
+✅ Special power-ups
+✅ Cyberpunk theme
+
+TROUBLESHOOTING:
+- If game won't start: Make sure you're in the cyber-hunt-game folder
+- If audio doesn't work: Click anywhere on the page first
+- If performance is slow: Close other browser tabs
+
+Enjoy hunting threats in the cyberpunk future! 🎯⚡
